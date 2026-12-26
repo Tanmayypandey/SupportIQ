@@ -1,0 +1,9 @@
+Complaint,Predicted Category,Confidence,Confidence Status,Urgency,Escalation Decision
+Someone stole money from my bank account through unauthorized transactions.,Checking or savings account,48.54,Low - Needs Review,High,Immediate Escalation
+Debt collectors are threatening to contact my family.,Debt collection,76.17,Medium,High,Immediate Escalation
+I was charged twice for the same credit card purchase.,Credit card,97.54,High,Low,Normal Processing
+My mortgage company is not applying my monthly payment.,Mortgage,92.21,High,Low,Normal Processing
+I transferred money but the recipient never received it.,"Money transfer, virtual currency, or money service",52.27,Low - Needs Review,Low,Human Review
+I have a general question about my savings account.,Checking or savings account,48.47,Low - Needs Review,Low,Human Review
+My credit card payment was deducted but still shows as unpaid.,Credit card,87.04,High,Low,Normal Processing
+A scammer hacked my bank account and stole my money.,"Money transfer, virtual currency, or money service",51.45,Low - Needs Review,High,Immediate Escalation
