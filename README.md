@@ -155,6 +155,9 @@ B.Tech — Computer Science and Engineering (AI & ML)
 
 GitHub: [Tanmayypandey](https://github.com/Tanmayypandey)
 
+
+live demo: https://supportiq-nidfbcgabmbrain97jmxb6.streamlit.app/
+
 ---
 
 *SupportIQ — Turning financial complaints into actionable intelligence.*
